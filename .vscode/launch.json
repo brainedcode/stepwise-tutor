@@ -1,0 +1,47 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            // ✅ NO --reload: debugpy attaches to a single process so breakpoints work.
+            // Use this config when you need to step through code with breakpoints.
+            "name": "Debug API (uvicorn)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "uvicorn",
+            "args": [
+                "main:app",
+                "--port",
+                "8000"
+            ],
+            "cwd": "${workspaceFolder}/apps/api",
+            "python": "${workspaceFolder}/apps/api/venv/Scripts/python.exe",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/apps/api"
+            },
+            "envFile": "${workspaceFolder}/apps/api/.env",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            // Use this when you only need auto-reload (no breakpoints).
+            "name": "Run API with --reload (no breakpoints)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "uvicorn",
+            "args": [
+                "main:app",
+                "--port",
+                "8000",
+                "--reload"
+            ],
+            "cwd": "${workspaceFolder}/apps/api",
+            "python": "${workspaceFolder}/apps/api/venv/Scripts/python.exe",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/apps/api"
+            },
+            "envFile": "${workspaceFolder}/apps/api/.env",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        }
+    ]
+}

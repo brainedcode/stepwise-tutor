@@ -1,0 +1,83 @@
+# --- Personal deployment docs (contain project IDs) ---
+DEPLOYMENT.md
+
+# --- Common / OS ---
+.DS_Store
+Thumbs.db
+.cache/
+tmp/
+
+# --- IDEs / Editors ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# --- Node / Frontend ---
+**/node_modules/
+**/dist/
+**/build/
+**/out/
+**/.next/
+**/.svelte-kit/
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/.pnpm-debug.log*
+
+# --- Python / API ---
+**/venv/
+**/env/
+**/ENV/
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/*.so
+**/.Python
+**/build/
+**/develop-eggs/
+**/dist/
+**/downloads/
+**/eggs/
+**/.eggs/
+**/lib/
+**/lib64/
+**/parts/
+**/sdist/
+**/var/
+**/wheels/
+**/share/python-wheels/
+**/*.egg-info/
+**/.installed.cfg
+**/*.egg
+**/MANIFEST
+
+# --- Project Specific Debug ---
+**/debug_images/
+
+# --- Environment / Secrets (CRITICAL) ---
+**/.env
+**/.env.*
+**/secrets/
+**/*.pem
+**/*.key
+**/*-credentials.json
+**/*-sa.json
+
+# --- Firebase CLI (local cache / deploy state) ---
+.firebase/
+.firebase/**
+# --- Documentation / Artifacts ---
+/artifacts/
+
+!apps/api/.env.example
+
+# Allow application source lib directories
+!apps/web/src/lib/
+!apps/web/src/lib/**
+!apps/api/lib/
