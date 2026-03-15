@@ -72,6 +72,9 @@ tmp/
 # --- Firebase CLI (local cache / deploy state) ---
 .firebase/
 .firebase/**
+.firebaserc
+.firebase/
+.firebase/**
 # --- Documentation / Artifacts ---
 /artifacts/
 
